@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 02 - Catálogo Comercial</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">DS • Bootstrap 5</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPortifolio" aria-controls="menuPortifolio" aria-expanded="false" aria-label="Alternar navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPortifolio">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio01.html">Desafio 01</a></li>
+                <li class="nav-item"><a class="nav-link active" href="desafio02.html">Desafio 02</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio03.html">Desafio 03</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio04.html">Desafio 04</a></li>
+                <li class="nav-item"><a class="nav-link" href="desafio05.html">Desafio 05</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<main class="container my-5 flex-grow-1">
+    <h2 class="text-center mb-2">Café da Praça</h2>
+    <p class="text-center text-muted mb-4">Catálogo de produtos • Campo Largo</p>
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="cafe-expresso.webp" class="card-img-top" alt="Xícara de café expresso" style="height: 190px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Café expresso</h5>
+                    <p class="card-text">Café preparado na hora.</p>
+                    <p class="fs-5 fw-bold mt-auto mb-3">R$ 7,00</p>
+                    <a href="mailto:contato@exemplo.com?subject=Pedido%20-%20Cafe%20expresso" class="btn btn-success">Fazer pedido</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="cappuccino.webp" class="card-img-top" alt="Xícara de cappuccino" style="height: 190px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Cappuccino</h5>
+                    <p class="card-text">Café com leite e espuma cremosa.</p>
+                    <p class="fs-5 fw-bold mt-auto mb-3">R$ 10,00</p>
+                    <a href="mailto:contato@exemplo.com?subject=Pedido%20-%20Cappuccino" class="btn btn-success">Fazer pedido</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="pao-de-queijo.webp" class="card-img-top" alt="Pães de queijo" style="height: 190px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pão de queijo</h5>
+                    <p class="card-text">Porção com pães de queijo assados.</p>
+                    <p class="fs-5 fw-bold mt-auto mb-3">R$ 8,00</p>
+                    <a href="mailto:contato@exemplo.com?subject=Pedido%20-%20Pao%20de%20queijo" class="btn btn-success">Fazer pedido</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="sanduiche-natural.webp" class="card-img-top" alt="Sanduíche tostado" style="height: 190px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Misto quente</h5>
+                    <p class="card-text">Pão tostado com queijo e presunto.</p>
+                    <p class="fs-5 fw-bold mt-auto mb-3">R$ 12,00</p>
+                    <a href="mailto:contato@exemplo.com?subject=Pedido%20-%20Misto%20quente" class="btn btn-success">Fazer pedido</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="croissant.webp" class="card-img-top" alt="Croissant" style="height: 190px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Croissant</h5>
+                    <p class="card-text">Massa folhada assada para acompanhar o café.</p>
+                    <p class="fs-5 fw-bold mt-auto mb-3">R$ 9,00</p>
+                    <a href="mailto:contato@exemplo.com?subject=Pedido%20-%20Croissant" class="btn btn-success">Fazer pedido</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100">
+                <img src="bolo-de-fuba.webp" class="card-img-top" alt="Bolo de fubá" style="height: 190px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Bolo de fubá</h5>
+                    <p class="card-text">Fatia de bolo caseiro de milho.</p>
+                    <p class="fs-5 fw-bold mt-auto mb-3">R$ 8,00</p>
+                    <a href="mailto:contato@exemplo.com?subject=Pedido%20-%20Bolo%20de%20fuba" class="btn btn-success">Fazer pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<footer class="bg-dark text-white-50 text-center py-3 mt-auto">
+    <small>Curso Técnico em Desenvolvimento de Sistemas • SESI/SENAI Campo Largo</small>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
